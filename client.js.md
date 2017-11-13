@@ -5,7 +5,7 @@
 * **inactive**: is a client without orders yet.
 * **widget lead**: is a client created via widget.
 * **active**: is a client with orders.
-* **0**: TO DO.
 * **Duplicate**: is a diplicate client.
+* **0**: TO DO.
 * **''**: TO DO.
 * **Deleted**: TO DO.
