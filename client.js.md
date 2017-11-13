@@ -1,6 +1,7 @@
 # client.js
 
-## status: _select count(status), status from aclients group by status;_
+## status:
+_select count(status), status from aclients group by status;_
 * **paused**: is a client with a canceled order. _*supported_
 * **inactive**: is a client without orders yet. _*supported_
 * **widget lead**: is a client created via the widget. _*supported_
