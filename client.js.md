@@ -1,11 +1,11 @@
 # client.js
 
 ## status:
-* **paused**: is a client with a canceled order.
-* **inactive**: is a client without orders yet.
-* **widget lead**: is a client created via widget.
-* **active**: is a client with orders.
-* **Duplicate**: is a diplicate client.
-* **0**: TO DO.
-* **''**: TO DO.
-* **Deleted**: TO DO.
+* **paused**: is a client with a canceled order. _*supported_
+* **inactive**: is a client without orders yet. _*supported_
+* **widget lead**: is a client created via the widget. _*supported_
+* **active**: is a client with orders. _*supported_
+* **Duplicate**: is a duplicate client. _*bug_
+* **0**: TO DO. _*bug_
+* **''**: TO DO. _*bug_
+* **Deleted**: TO DO. _*bug_
