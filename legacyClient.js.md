@@ -1,4 +1,4 @@
-# client.js
+# legacyClient.js
 
 ## status:
 _select count(status), status from aclients group by status;_
