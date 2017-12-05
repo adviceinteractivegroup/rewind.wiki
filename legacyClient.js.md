@@ -51,3 +51,11 @@ _select count(d5) from aclients where d5='' and deleted='false' and inactive = 0
 ## zipcode (d6):
 _select count(d6) from aclients where d6='' and deleted='false' and inactive = 0 and status = 'Active';_
 * **''**: 1099. _*bug_
+
+## website (d9):
+_select count(d9) from aclients where d9='' and deleted='false' and inactive = 0 and status = 'Active';_
+* **''**: 9463.
+
+## email (d10):
+_select count(d10) from aclients where d10='' and deleted='false' and inactive = 0 and status = 'Active';_
+* **''**: 33408.
