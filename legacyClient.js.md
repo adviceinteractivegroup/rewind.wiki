@@ -21,3 +21,19 @@ _this key has more priority that inactive key_
 _select count(inactive), inactive from aclients group by inactive;_
 * **0**: is an active client. _*supported_
 * **1**: is an inactive client. _*supported_
+
+## google_category_id:
+_select count(google_category_id) from aclients where google_category_id!='';_
+* **''**: 2583971. _*bug_
+
+## name (d1):
+_select count(d1) from aclients where d1='' and deleted='false' and inactive = 0 and status = 'Active';_
+* **''**: 993. _*bug_
+
+## address (d3):
+_select count(d3) from aclients where d3='' and deleted='false' and inactive = 0 and status = 'Active';_
+* **''**: 27. _*bug_
+
+## phone (d7):
+_select count(d7) from aclients where d7='' and deleted='false' and inactive = 0 and status = 'Active';_
+* **''**: 349. _*bug_
