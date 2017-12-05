@@ -37,3 +37,17 @@ _select count(d3) from aclients where d3='' and deleted='false' and inactive = 0
 ## phone (d7):
 _select count(d7) from aclients where d7='' and deleted='false' and inactive = 0 and status = 'Active';_
 * **''**: 349. _*bug_
+
+## city (d4):
+_select count(d4) from aclients where d4='' and deleted='false' and inactive = 0 and status = 'Active';_
+* **''**: 510. _*bug_
+* WE don't have a standard to save address.
+https://github.com/adviceinteractivegroup/npm-package-util/blob/master/lib/address.js
+
+## state (d5):
+_select count(d5) from aclients where d5='' and deleted='false' and inactive = 0 and status = 'Active';_
+* **''**: 1099. _*bug_
+
+## zipcode (d6):
+_select count(d6) from aclients where d6='' and deleted='false' and inactive = 0 and status = 'Active';_
+* **''**: 1099. _*bug_
